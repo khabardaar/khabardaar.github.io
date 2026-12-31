@@ -14,7 +14,7 @@
     <atom:link href="https://khabardaar.com/episode/index.xml" rel="self" type="application/rss+xml" />
     <link>https://khabardaar.com/</link>
     <description>Khabardaar is a Hindi language podcast discussing Bollywood movies. Hosted by lifelong Bollywood fans Aparita Bhandari and Baisakhi Roy, it offers an in-depth look at the Hindi film industry.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 04:10:07 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:10:07 -0500</lastBuildDate>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
     <language>hi</language>
@@ -39,6 +39,39 @@
     </image>
     <itunes:category text="TV &amp; Film">
       </itunes:category><generator>Hugo -- gohugo.io</generator>
+        <item>
+          
+            <title>#138 Remembering Asha Bhonsle
+          
+          
+          </title>
+          <link>https://khabardaar.com/asha-bhonsle/</link>
+          <pubDate>Thu, 31 Dec 2026 04:10:07 -0500 </pubDate>
+          <dc:creator></dc:creator>
+          <guid>https://khabardaar.hel1.your-objectstorage.com/KPE 138 Asha Bhonsle.mp3</guid>
+          <itunes:author>Khabardaar Podcast</itunes:author>
+          
+          <itunes:episode>138</itunes:episode>
+          
+        
+          <itunes:title>#138 Remembering Asha Bhonsle</itunes:title>
+        
+        <itunes:subtitle><![CDATA[
+        
+        Episode 138: Remembering Asha Bhonsle
+        
+        ]]></itunes:subtitle>
+        <itunes:summary>Episode 138: Remembering Asha Bhonsle</itunes:summary>
+        <description>Episode 138: Remembering Asha Bhonsle</description>
+        <googleplay:description>Episode 138: Remembering Asha Bhonsle</googleplay:description>
+        <content:encoded><![CDATA[<p>In this episode, Aparita speaks with Suanshu Khurana, an award-winning journalist and music critic currently serving as a Senior Assistant Editor at The Indian Express. Khurana had written a moving obituary for Asha Bhonsle, when the iconic playback singer died on 12 April 2026.</p>
+<p>You can read that obituary <a href="https://indianexpress.com/article/entertainment/bollywood/asha-bhosle-whose-range-redefined-bollywood-playback-singing-dies-at-92-10632345/">here</a>.</p>
+<p>For more on Khurana&rsquo;s writing, check out her <a href="https://indianexpress.com/profile/author/suanshu-khurana/">profile page</a> that links to her takes on Indian culture, with a specific focus on classical music, cinema, and the arts.</p>
+<p><a href="https://indianexpress.com/article/lifestyle/art-and-culture/the-loneliness-of-kishori-amonkar/">This article</a> on Kishori Amonkar is another wonderful read.</p>
+<p>Music: ItsWatr</p>
+]]></content:encoded><itunes:image href="https://khabardaar.com/img/episode/ep138.jpg"></itunes:image>
+          <googleplay:image href="https://khabardaar.com/img/episode/ep138.jpg"></googleplay:image><enclosure url="https://khabardaar.hel1.your-objectstorage.com/KPE%20138%20Asha%20Bhonsle.mp3" length="367777984" type="audio/mpeg" /><itunes:duration>0:38:18</itunes:duration><itunes:explicit>false</itunes:explicit>
+          <googleplay:explicit>no</googleplay:explicit></item>
         <item>
           
             <title>#137 Dorothy
